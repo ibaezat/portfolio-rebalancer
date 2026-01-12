@@ -1,7 +1,7 @@
 # Portfolio Rebalancer - Task for Fintual
 
 This project implements a simple portfolio management module that is capable of rebalancing a financial portfolio,
-this module is part of a personal investments and trading application
+this module is part of a personal investments and trading application.
 
 The goal of this project is apply for a position in Fintual's development team,
 but talking about technical details, the goal of this portfolio management module is
